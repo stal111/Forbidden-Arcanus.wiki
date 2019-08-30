@@ -28,6 +28,8 @@
 
 ****Runic Tenebris Core**** - You have to Right Click a Runic Tenebris Frame with Dark Nether Star to create it.
 
+**Magical Farmland** - To get it, Right click normal Farmland with Arcane Crystal Dust. Doubles Crop Drops.
+
 
 ## --- Others: ---
 
