@@ -2,6 +2,8 @@
 
 ## --- Items: ---
 
+**Soul Extractor** - Hold Right click on Soul Sand to get a Soul, the Soul Sand will turn into Soulles Sand.
+
 **Orb Of Temporary Flight** - It can be found in End City treasure chests. Grants 5 Minutes of flight on use.
 
 **Pixi In A Bottle Block** - To get them you have to right click on Bottle Block with Pixi inside your hand. Same with Corrupt pixi.
@@ -10,14 +12,22 @@
 
 **Dragon Scale** - Just put Mystical Dagger and a Dragon Head in the crafting grid. Mystical Dagger can be used as really fast weapon.
 
-**Draco Arcanus Scepter** - In 1.12 and 1.13 Minecraft Versions it shoot powerfull energy balls. In 1.14 it's not working yet due to many things changed in Forge. Use it just like a bow. 
+**Draco Arcanus Scepter** - It can shoot powerfull energy balls. Use it just like a bow. 
 
-**Golden Orchid Seeds** - Seeds can be obtained from Yellow Orchids which spawn in Flower Forest Biomes.
+**Golden Orchid Seeds** - Seeds can be obtained by crafting a Yellow Orchid together with 4 Arcane Gold Nuggets.
+
+**Seed Bullet** - Throw it to receive a random Seed.
+
+**Chorus Pearl** - Throwing it on an Entity will make it teleport away in a 50 block radius.
+
+**Bone Tools** - Beside the use as Tool they can also be used as Bone Meal.
+
+**Spectral Eye Amulet** - Applies the Glowing Effect to all Entities near the Player when in Inventory.
 
 
 ## --- Ores: ---
 
-**Runestone (rune)** - It can be found from y 0 to y 20. It's harder to find from 1.14.3 Mod Version and above. 
+**Runestone** - It can be found from y 0 to y 20. It's harder to find from 1.14.3 Mod Version and above. 
 
 **Dark Rune** - To get it, right click on Runic Tenebris Core. One Rune gives you One Dark Rune.
 
@@ -33,12 +43,12 @@
 
 ## --- Others: ---
 
-**Cherrywood** - Generates in Plains Biomes, very common.
+**Cherrywood** - Generates in Plains Biomes, very common. Can be used for building.
 
-**Mysterywood** - It generates only in Flower Forest Biomes, so it is rare.
+**Mysterywood** - It only generates in Flower Forest Biomes, so it's very rare.
 
-**Edelwood** - Only generates in Dark Forest and Dark Forest Hills Biomes, can also be crafted.
+**Edelwood** - Only generates in Dark Forest and Dark Forest Hills Biomes, can also be crafted. Smelt it to get Dark Matter.
 
 **Dark Beacon** - It's working like a normal beacon but as a base you need Arcane Gold Block. Effects will only apply for mobs, not for players. Work in progress, it's not working yet.
 
-**Arcane Dragon Egg** - It's only working like decoration. (will maybe get a use soon)
+**Arcane Dragon Egg** - It's only a decoration for now. (will maybe get a use soon)
