@@ -24,6 +24,17 @@
 
 **Spectral Eye Amulet** - Applies the Glowing Effect to all Entities near the Player when in Inventory.
 
+**Xpetrified Orb** - Use it to get 91 Experience Points.
+
+**Eternal Stella** - Crafted from four Xpetrified Orbs and a Stellarite Piece. It can be right-clicked up to three times to fully repair all items in your inventory. Combine it in a Smithing Table with a damagable Item to make it Indestructible.
+
+**Mundabitur Dust** - Used to transform stuff, for example it can be used to charge a Creeper or to create an Arcane Crystal Obelisk.
+
+**Strange Root** - Rarely drops from Petrified Roots, can be used as alternative to Nether Warts in order to brew Akward Potions.
+
+**Spawner Scrap** - Drops when breaking a Spawner, can be combined in a Smithing Table together with an Arcane Crystal Block to get a Quantum Catcher.
+
+**Quantum Catcher** - Can be used to transport Entities.
 
 ## --- Ores: ---
 
