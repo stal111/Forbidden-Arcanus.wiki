@@ -36,6 +36,9 @@
 
 **Quantum Catcher** - Can be used to transport Entities.
 
+**Edelwood Bucket** - Can hold multiple Fluids at once. Can also hold stews and some small animals.
+
+
 ## --- Ores: ---
 
 **Runestone** - It can be found from y 0 to y 20. It's harder to find from 1.14.3 Mod Version and above. 
@@ -44,12 +47,24 @@
 
 **Arcane Crystal** - It is such easy to find like Iron, but deeper.
 
+**Xpetrified Ore** - Drops a Xpetrified Orb.
+
+**Stella Arcanum** - Can be found from y0 to y60, but it's very rare. It will explode when you break it. Drops a Stellarite Piece.
+
 
 ## --- Blocks: ---
 
 ****Runic Tenebris Core**** - You have to Right Click a Runic Tenebris Frame with Dark Nether Star to create it.
 
 **Magical Farmland** - To get it, Right click normal Farmland with Arcane Crystal Dust. Doubles Crop Drops.
+
+**Black Hole** - You can create one by throwing Dark Matter together with Corrupti Dust on the ground. It will attract Items and delete them. It also collects Experience Orbs and once it absorbed enough, it will throw out a Xpetrified Orb. (-> Transforms Experience Orbs into Items)
+
+**Edelwood Ladder** - Twice as fast as a normal Ladder.
+
+**Hephaestus Forge** - Not implemented yet, but it will be an important block in the future. You should already collect some Stellarite for it. :)
+
+**Arcane Crystal Obelisk** - Created by placing two Arcane Crystal Blocks on top of an Arcane Polished Darkstone and right-clicking one of the three blocks with Mundabitur Dust.
 
 
 ## --- Others: ---
@@ -60,6 +75,6 @@
 
 **Edelwood** - Only generates in Dark Forest and Dark Forest Hills Biomes, can also be crafted. Smelt it to get Dark Matter.
 
-**Dark Beacon** - It's working like a normal beacon but as a base you need Arcane Gold Block. Effects will only apply for mobs, not for players. Work in progress, it's not working yet.
+**Dark Beacon** - Not implemented yet. 
 
-**Arcane Dragon Egg** - It's only a decoration for now. (will maybe get a use soon)
+**Arcane Dragon Egg** - It's just a decoration for now. (will maybe get a use soon)
