@@ -1,5 +1,12 @@
 # Forbidden And Arcanus Mod Wiki
 
+
+
+
+
+
+**THIS WIKI IS OUTDATED! A BETTER VERSION CAN BE FOUND AT: https://wiki.valhelsia.net/external-mods/forbidden-and-arcanus/wiki**
+-
 ## --- Items: ---
 
 **Soul Extractor** - Hold Right click on Soul Sand to get a Soul, the Soul Sand will turn into Soulles Sand.
